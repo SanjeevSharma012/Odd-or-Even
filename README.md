@@ -87,3 +87,7 @@ Math.floorMod	Handles negative numbers safely	Slightly verbose
 Boolean toggle	Useful for sequences	Inefficient for single numbers
 Requirements
 Java 8 or higher
+
+
+Author
+Sanjeev Sharma
