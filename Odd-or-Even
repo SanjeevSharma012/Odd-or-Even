@@ -1,0 +1,33 @@
+class Solution {
+    static boolean isEven(int n) {
+        return n % 2 == 0;
+    }
+}
+
+class Solution {
+    static boolean isEven(int n) {
+        return (n & 1) == 0;
+    }
+}
+
+class Solution {
+    static boolean isEven(int n) {
+        return (n & 1) == 0;
+    }
+}
+
+class Solution {
+    static boolean isEven(int n) {
+        return Math.floorMod(n, 2) == 0;
+    }
+}
+
+class Solution {
+    static boolean isEvenSequence(int n) {
+        boolean isEven = true;
+        for(int i = 0; i < n; i++) {
+            isEven = !isEven; // toggles for each number
+        }
+        return isEven;
+    }
+}
